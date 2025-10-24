@@ -38,3 +38,4 @@ if st.button("Prédire"):
             st.write(prob_map)
     except Exception as e:
         st.error(f"Erreur lors de la prédiction : {e}")
+        
